@@ -5,4 +5,9 @@
 * Som användare vill jag kunna lägga till en kommentar på mina sparade teer för att kunna komma ihåg hur de var
 * Som användare vill jag kunna byta ordning på mina sparade teer för att kunna lägga de i vald ordning
 * Som användare vill jag kunna betygsätta teer för att komma ihåg vad jag tycket om det
+filtrera utifrån färg
+land
+distrikt
+namn
+köpt ifrån/märke
 
